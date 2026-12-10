@@ -8,7 +8,7 @@
       "name": "common-elements",
       "source": {
         "source": "local",
-        "path": "./plugins/common-elements"
+        "path": "./codex/common-elements"
       },
       "policy": {
         "installation": "AVAILABLE",

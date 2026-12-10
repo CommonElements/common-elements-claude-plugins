@@ -14,22 +14,23 @@ As of 2026 OpenAI's Apps SDK docs redirect to https://developers.openai.com/plug
 
 ## The package
 
-Built from `plugins/common-elements/`: `plugin.json` (the OpenAI-format manifest with the `com.openai` interface block), `.mcp.json`, `skills/`, and the logo. Make the ZIP:
+The OpenAI-format manifest, Codex skills and logo are in `codex/common-elements/`. The following commands package those files with the HTTP MCP configuration used by the existing ChatGPT submission instructions. Run them from the repository root.
 
 ```bash
-cd ~/dev/common-elements-claude-plugins
+python3 scripts/sync-codex.py
 mkdir -p dist
-(cd plugins/common-elements && zip -r ../../dist/common-elements-openai.zip plugin.json .mcp.json skills assets -x '*.DS_Store')
-(cd submissions && zip ../dist/common-elements-openai.zip assets/common-elements-512.png)
+package_dir=$(mktemp -d)
+cp codex/common-elements/plugin.json plugins/common-elements/.mcp.json "$package_dir/"
+cp -R codex/common-elements/skills codex/common-elements/assets "$package_dir/"
+cp submissions/assets/common-elements-512.png "$package_dir/assets/"
+archive="$PWD/dist/common-elements-openai.zip"
+(cd "$package_dir" && zip -r "$package_dir/common-elements-openai.zip" plugin.json .mcp.json skills assets -x '*.DS_Store')
+mv "$package_dir/common-elements-openai.zip" "$archive"
 ```
 
-Updated 2026-11-20: the 512 px PNG moved out of `plugins/common-elements/assets/` (plugin 1.1.2), because nothing in the Claude plugin reads it and the Claude directory flagged it as an unread asset. The second line adds it to the ZIP at the same `assets/` path from `submissions/assets/`.
+`dist/` is git-ignored. If the dashboard requires `streamable-http` in `.mcp.json`, use `codex/common-elements/mcp.json` as the source for that file. OpenAI’s converter guide is https://developers.openai.com/plugins/guides/submit-claude-plugin.md.
 
-`dist/` is git-ignored.
-
-Check before uploading: `.mcp.json` uses `"type": "http"` (the Claude Code form). If the dashboard rejects it, swap in the contents of `plugins/common-elements/mcp.json` (`"type": "streamable-http"`) as `.mcp.json` inside the ZIP. Do not include `commands/`, `.claude-plugin/` or anything with secrets. OpenAI's converter guide for Claude plugins is https://developers.openai.com/plugins/guides/submit-claude-plugin.md.
-
-Manifest fields already set in `plugins/common-elements/plugin.json` (limits checked):
+Manifest fields in `codex/common-elements/plugin.json`:
 
 | Field | Value | Limit |
 |---|---|---|

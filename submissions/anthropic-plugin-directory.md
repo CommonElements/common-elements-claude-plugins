@@ -14,6 +14,9 @@ Updated 2026-11-20. The note above stays as written. Since 2026-10-21 the portal
 
 Version 1.1.2 responds to the findings that are known: the warnings (`ASSETS_PASSED_UNREAD`) and the legal high-risk framing (Directory Policy 1A/1B: quote-only statute answers, a disclosure in every answer, and compliance scans as pointers). The connector side drops the compliance grade and score in CommonElements/common-elements#1224. Next step: if the submission shows **Resubmit for review** on its Review tab (it was rejected), use that; otherwise select **Check for new commits** on the plugin's page after 1.1.2 is merged. Audit and evidence: `docs/2026-11-20-claude-plugin-submission.md` in the Common Elements workspace.
 
+**December 10 review.** The directory refused version 1.1.2 at commit `56a85ff` for commands and web addresses in the package. The security scan passed. The 1.1.3 candidate removes setup instructions and addresses from executable guidance and moves the other client's metadata outside the submitted directory. The GitHub repository, Claude package path, plugin name and hosted endpoint are unchanged. The existing listing is the place to request review of the replacement. A replacement can close the 1.1.2 appeal, so record the operator's decision before updating the tracked release. Local validation and authenticated connector checks do not decide directory acceptance.
+
+
 ## File checklist (original check 2026-10-04)
 
 | Requirement | Status |

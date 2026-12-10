@@ -44,8 +44,8 @@ Personal contact details (email, phone, mailing address) for individuals, such a
 ## Releasing (maintainers)
 
 1. Change the plugin under `plugins/common-elements/`. Skills must use tool names that exist on the live server (`apps/web/app/api/[transport]/_lib/` in the Common Elements app); rename a tool there and update the skills in the same release.
-2. Bump `version` in `plugins/common-elements/.claude-plugin/plugin.json` (and the Codex `plugin.json` beside it). The version lives only in the plugin manifests, never in `marketplace.json`. Users stay on the old copy until it changes.
-3. `claude plugin validate .` and `claude plugin validate --strict plugins/common-elements` must pass. CI runs both.
+2. Bump `version` in `plugins/common-elements/.claude-plugin/plugin.json` and `codex/common-elements/plugin.json`. The version lives only in the plugin manifests, never in `marketplace.json`. Users stay on the old copy until it changes.
+3. Run `python3 scripts/sync-codex.py --write` after editing skills, the status command or the icon. Commit the generated Codex files. CI checks parity with `python3 scripts/sync-codex.py`, runs `node scripts/check-directory-policy.mjs` and validates the Claude marketplace and plugin with `claude plugin validate .` and `claude plugin validate --profile directory --strict plugins/common-elements`.
 4. Install from your local checkout in an isolated config and confirm the skills and the MCP server load:
    ```bash
    export CLAUDE_CONFIG_DIR=$(mktemp -d)

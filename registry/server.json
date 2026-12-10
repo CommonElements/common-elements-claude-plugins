@@ -3,7 +3,7 @@
   "name": "com.commonelements/data",
   "title": "Common Elements",
   "description": "Community association records, statutes, licenses, RFPs and the change feed. OAuth or API key.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://commonelements.com/developers/mcp",
   "repository": {
     "url": "https://github.com/CommonElements/common-elements-claude-plugins",

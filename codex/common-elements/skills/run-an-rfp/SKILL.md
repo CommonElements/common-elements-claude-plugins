@@ -1,6 +1,6 @@
 ---
 name: run-an-rfp
-description: Draft, publish and track requests for proposals for association projects. For a private draft, ask which organization will post. Until the user selects it, write an unsaved draft in the conversation with placeholders for missing terms. Publishing and vendor contact each require explicit approval.
+description: Use when the user wants to draft, publish or manage a request for proposals (RFP) or bid for an association project, compare proposals, or award or cancel an RFP on Common Elements. Drafts privately first, asks which organization will post, leaves unknown terms as placeholders, and publishes, contacts vendors or awards only after the user approves the preview.
 ---
 
 # Run an RFP on Common Elements

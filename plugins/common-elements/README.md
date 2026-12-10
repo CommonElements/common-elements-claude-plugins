@@ -1,6 +1,6 @@
 # Common Elements for Claude
 
-[Common Elements](https://commonelements.com) is the information network for community associations. This plugin brings it into Claude chat, Cowork and Claude Code: HOA, condo and co-op association records, state statutes with citations, the vendor directory and reviews, the RFP Hub, and the change feed of board and management moves.
+[Common Elements](https://commonelements.com) is the information network for community associations. This plugin brings it into Claude chat, Cowork and Claude Code: HOA, condo and co-op association records with their source and as-of date, state statutes with citations, contractor and manager license checks, the RFP Hub, and the change feed of board and management moves.
 
 The plugin bundles the hosted Common Elements MCP server with OAuth sign-in and adds:
 
@@ -13,13 +13,17 @@ The plugin bundles the hosted Common Elements MCP server with OAuth sign-in and 
 | `track-association-changes` | Find associations that changed board, president or management company, by state, county and date |
 | Connection status | Show the signed-in account and active organization |
 
+## Prompts
+
+The server also offers five prompts for the same workflows: due diligence on an association, find associations in my territory, check a statute, find vendors, and what changed in my county. In Claude Code they appear as `/common-elements:` commands.
+
 ## Your connection
 
 Sign in with your Common Elements account through Claude’s connector settings. Choose the access needed for your task on the consent screen. You can revoke access in Common Elements under **Settings → Connected apps**. Ask for your connection status to see which organization the connector will use.
 
 ## Plans
 
-A free account works. Statutes, compliance scans, license checks, vendors, reviews and the RFP Hub work on every plan. Free access to association records returns public-record basics for up to 5 rows. Management, officers, vendors on record, nearby search and the change feed need a Builder Data plan or higher; building safety and hazard risk need Growth or higher. [Data plans and limits](https://commonelements.com/developers/mcp).
+A free account works. Statutes, compliance scans, license checks, vendors, reviews, change-feed summaries and the RFP Hub work on every plan. Free access to association records returns public-record basics for up to 5 rows, and the change feed returns fewer rows over a shorter window. Management, officers, vendors on record and nearby search need a Builder Data plan or higher; building safety and hazard risk need Growth or higher. [Data plans and limits](https://commonelements.com/developers/mcp).
 
 ## Data and privacy
 
@@ -41,6 +45,7 @@ Common Elements complements the management and accounting software associations 
 
 - "Find SUNSET CHATEAU CONDO ASSN in Pinellas County, Florida and summarize its public record."
 - "Find the Florida statute on condominium reserves and quote the relevant section with its citation."
+- "Check whether ACME Roofing & Sheet Metal Company holds a current Florida license."
 - "Draft an RFP for replacing our clubhouse roof. Keep it private and do not publish it."
 - "Which Florida condo associations had a management change observed this quarter?"
 
@@ -52,7 +57,7 @@ The nearby map, hazard scorecard and compliance findings list render interactive
 - **Missing permission:** grant only the area needed for your task. Read access does not include write access. The user must be entitled to the organization and record in Common Elements; reconnecting cannot bypass those permissions.
 - **Wrong organization:** ask Claude to show your current Common Elements organization before requesting a change. Changing it is an account write.
 - **Plan limit or quota:** the result identifies the restriction. Narrow the request or wait for the stated reset; do not repeatedly retry or represent restricted data as an empty dataset.
-- **Empty records:** coverage varies. An empty result means no matching record in this service, not that a vendor, risk or legal obligation does not exist.
+- **Empty records:** coverage varies. An empty result means nothing on file in Common Elements, not that a vendor, risk or legal obligation does not exist. The result says what to try next. The verified vendor directory is still small; license records cover far more contractors.
 - **Publishing or sending:** review the server's preview before approving. An expired confirmation needs a new preview. If a write times out, inspect the saved record before retrying to avoid duplicates.
 
 [Contact Common Elements support](https://commonelements.com/contact) or [report a security issue](https://commonelements.com/.well-known/security.txt).

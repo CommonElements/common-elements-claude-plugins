@@ -1,6 +1,6 @@
 ---
 name: research-association
-description: Find a specific HOA, condo or co-op association in Common Elements and brief the user on its record (type, location, units, registration status, management company, board on record, building-safety filings, hazard risk, vendors on record). Use when the user names an association, gives a community name or coordinates, or asks who manages a community.
+description: Use when the user names an HOA, condominium or co-op association, asks who manages a community, wants due diligence on an association before buying, managing or bidding, or gives a community name, address or coordinates. Finds the association in Common Elements and briefs on its public record (type, location, units, registration, management company, board on record, building safety, hazard risk) with each record's source and as-of date, and says what is not on file.
 ---
 
 # Research an association with Common Elements

@@ -1,5 +1,7 @@
 # Directory submission packets
 
+Updated 2026-12-14: the connector packet is rewritten for server 1.2.0 (79 tools, 5 prompts, lazy auth, the playbook's listing rules); still nothing submitted. Vendor search stays out of headline copy (17 verified vendor organizations on 2026-12-14).
+
 Updated 2026-10-09: the public plugin repository and a saved Anthropic plugin draft now exist. The October 4 gates below are historical observations, not current blockers or completion evidence. The 1.1.1 quality pass is tracked in `anthropic-plugin-directory.md`. **Nothing here has been submitted.** Every submission is public and most accept terms on behalf of Common Elements Inc., so an authorized representative reviews the acknowledgments before submission. Each file gives the exact field values and the click path.
 
 | Directory | File | How | Can go before the gates below? |
@@ -79,17 +81,9 @@ Use these exactly. No claims beyond what the server does today. Never describe C
 
 **Categories (pick the closest the form offers, up to 5):** Real estate; Legal and compliance; Data and research; Business and productivity.
 
-## Tool list (65, verified in code and against the live connector, 2026-10-04)
+## Tool list
 
-Registered through `apps/web/app/api/[transport]/_lib/register-tools.ts` (15), `_lib/data-tools.ts` (10), `_lib/account-read-tools.ts` (17) and `_lib/account-write-tools.ts` (23). The live claude.ai connector lists the same 65 names. Every tool sets all four annotation hints explicitly (`_lib/tool-meta.ts`).
-
-- **Connector pair, read-only (2):** `search`, `fetch`
-- **Data, read-only, `openWorldHint: true` (23):** `match_association`, `search_associations`, `get_association`, `find_associations_near`, `get_association_officers`, `get_association_management`, `get_association_risk`, `get_association_building_safety`, `list_association_vendors`, `list_manager_associations`, `verify_license`, `search_professionals`, `get_professional`, `scan_compliance`, `search_statutes`, `get_statute_section`, `list_statutes_by_state`, `search_vendors`, `get_vendor`, `get_vendor_reviews`, `get_state_summary`, `search_changes`, `get_changes_summary`
-- **Account, read-only, `openWorldHint: false` (17):** `whoami`, `list_my_orgs`, `get_active_context`, `get_my_profile`, `get_notification_prefs`, `list_notifications`, `list_relationships`, `list_relationship_invitations`, `list_forum_threads`, `get_forum_thread`, `list_rfp_categories`, `list_my_rfps`, `get_rfp`, `list_rfp_proposals`, `list_my_proposals`, `list_conversations`, `get_conversation`
-- **Account, self-scoped write (12; 1.1.1 server-readiness patch sets `destructiveHint: true`):** `set_active_context`, `follow_association`, `unfollow_association`, `update_notification_prefs`, `mark_notification_read`, `mark_all_notifications_read`, `create_rfp` (private draft), `update_rfp`, `create_proposal_draft`, `update_proposal`, `start_conversation`, `decline_relationship_invitation`
-- **Account, write, `destructiveHint: true` and confirm-gated (11):** `publish_rfp`, `award_rfp`, `cancel_rfp`, `submit_proposal`, `withdraw_proposal`, `send_message`, `create_forum_thread`, `reply_to_forum_thread`, `invite_relationship`, `accept_relationship_invitation`, `update_my_profile`. The first call returns a preview and a `confirmation_token`; only a second call with the token acts.
-
-Annotation justifications per bundle are in the Common Elements repo at `docs/MCP_MARKETPLACE_SUBMISSION.md` ("Annotation justifications"). That section predates the RFP draft tools and the follow tools, and calls `decline_relationship_invitation` confirm-gated; the code no longer gates it. Use the lists above.
+Updated 2026-12-14: the server registers 79 tools and 5 prompts (server 1.2.0). The current grouped list, with annotations and which tools need sign-in, is in [`anthropic-connectors-directory.md`](anthropic-connectors-directory.md#tool-list-79-tools-5-prompts-server-120). The 65-tool list that stood here (2026-10-04) is in git history.
 
 ## Record
 

@@ -1,6 +1,6 @@
 ---
 name: check-a-statute
-description: Use for association law and any request to review, extract or scan bylaws, an attachment or a governing document. Never locate or open a file for a scan or ask for a file path. Ask for a redacted clause pasted for scanning, or look up public statute text and cite it.
+description: Use when the user asks what a state's HOA, condominium or co-op law says on a topic (reserves, estoppel, assessments, meetings, records, elections), wants a statute quoted or cited, or asks to check bylaws, a governing document or a clause against the statutes. Finds and quotes statute text with its citation; for a document it asks for a redacted clause pasted for scanning and never opens files. Reference text, not legal advice.
 ---
 
 # Check a statute with Common Elements

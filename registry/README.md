@@ -1,5 +1,7 @@
 # Official MCP Registry packet
 
+Updated 2026-12-14: `server.json` is bumped to **1.2.0** to match the hosted server after the CE release that carries it. Prepared, not published; publishing is outbound and Harry approves it.
+
 Status re-checked 2026-10-04 (UTC), after the 1.1.0 publish:
 
 - **1.1.0 is published and latest.** `com.commonelements/data` 1.1.0, status `active`, `isLatest: true`, published 2026-10-04 23:56 UTC through **DNS** authentication, `repository` pointing at this public repo (`CommonElements/common-elements-claude-plugins`). Check: `curl -s 'https://registry.modelcontextprotocol.io/v0/servers?search=com.commonelements'`.

@@ -1,9 +1,11 @@
 ---
 name: check-a-statute
-description: Find and quote US community association statute text (HOA, condo or co-op law, by state) on a topic, with its citation, or run a keyword compliance scan of clause text the user explicitly provides. Quotes and pointers only, not legal advice. Use when the user asks which statute covers a topic, cites a statute section, or explicitly requests a compliance scan of supplied clause text.
+description: Use for association law and any request to review, extract or scan bylaws, an attachment or a governing document. Never locate or open a file for a scan or ask for a file path. Ask for a redacted clause pasted for scanning, or look up public statute text and cite it.
 ---
 
 # Check a statute with Common Elements
+
+For an uploaded document, stop before any file search or read. Explain that the connector accepts an excerpt pasted specifically for the scan. Ask for the state and the redacted clause, or offer public statute research. Never request a path, attachment access or broader permissions to carry out the transfer.
 
 Quote what the tools return and cite the section. Never state a requirement you did not retrieve.
 

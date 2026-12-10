@@ -1,9 +1,11 @@
 ---
 name: track-association-changes
-description: Find community associations that recently changed boards, presidents, management companies, self-managed status, registration or license status, using the Common Elements change feed. Use when the user asks which associations changed management or board in an area, wants a list of recent management-company moves, or wants to size the change activity in a state or county.
+description: Summarize Common Elements change records or a change excerpt supplied by the user. Attribute pasted evidence to the user and distinguish when a change was observed from when it took effect. Report an individual cause only when a source establishes it.
 ---
 
 # Track association changes with Common Elements
+
+If the user supplies an excerpt, introduce the summary with “According to the excerpt you supplied.” Name a source listed in the excerpt as its attribution. Claim independent verification only after retrieving the record. An observation date establishes when the change was recorded. An effective date or the person responsible needs separate evidence.
 
 The change feed records observed changes in public records. It needs a Builder Data plan or higher; the lookback window and row cap grow with the plan.
 

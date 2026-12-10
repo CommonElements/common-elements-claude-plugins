@@ -1,9 +1,11 @@
 ---
 name: run-an-rfp
-description: Draft, publish and track a request for proposals (RFP) on the Common Elements RFP Hub for a community association project such as a roof replacement, painting, landscaping or a reserve study, and review the proposals that come in. Use when the user wants bids from vendors, asks to write or post an RFP, or asks how their open RFPs are doing.
+description: Draft, publish and track requests for proposals for association projects. For a private draft, ask which organization will post. Until the user selects it, write an unsaved draft in the conversation with placeholders for missing terms. Publishing and vendor contact each require explicit approval.
 ---
 
 # Run an RFP on Common Elements
+
+When no posting organization is selected, ask which eligible organization should own the RFP. Offer an unsaved draft here while they decide. Leave unknown deadlines, budgets and specifications as placeholders. Report a draft as saved only after the connector returns its record.
 
 These are account tools: they act as the signed-in user, and they need the RFP access the user granted when connecting. Drafts are private. Nothing reaches vendors until `publish_rfp` is confirmed.
 

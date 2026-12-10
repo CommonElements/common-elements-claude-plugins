@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4
+
+Association research starts with the public record and explains which requested sections require a Data plan. Follow an association only after the user approves it.
+
 ## 1.1.3 (2026-12-10)
 
 Updated the connection guidance and moved metadata for other clients into their own distribution. The five skills, connection status check, hosted service and consent scopes continue to work as before.

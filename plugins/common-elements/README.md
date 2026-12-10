@@ -2,6 +2,8 @@
 
 [Common Elements](https://commonelements.com) is the information network for community associations. This plugin brings it into Claude chat, Cowork and Claude Code: HOA, condo and co-op association records, state statutes with citations, the vendor directory and reviews, the RFP Hub, and the change feed of board and management moves.
 
+Try asking about one association by name and county. Start with its public record, then follow it for updates if it is relevant to your work. When a requested section needs a paid plan, the connector explains which section is restricted and which plan unlocks it.
+
 The plugin bundles the hosted Common Elements MCP server with OAuth sign-in and adds:
 
 | Skill / command | What it does |

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (2026-12-14)
+
+Pairs with Common Elements MCP server 1.2.0. No change to the server URL or consent scopes.
+
+- Every skill description now leads with when to use it (the situations and words a user brings), so Claude picks the right skill more reliably. The safety rules that used to open the descriptions (no file access for scans, no guessed vendor lists, attribution of pasted change records) are unchanged and stay at the top of each skill body.
+- README: the headline copy leads with association records, statutes and license checks; the small verified vendor directory is described plainly; the five server prompts and the free change-feed summary are listed.
+
 ## 1.1.3 (2026-12-10)
 
 Updated the connection guidance and moved metadata for other clients into their own distribution. The five skills, connection status check, hosted service and consent scopes continue to work as before.

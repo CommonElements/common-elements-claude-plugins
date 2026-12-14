@@ -1,6 +1,6 @@
 ---
 name: track-association-changes
-description: Summarize Common Elements change records or a change excerpt supplied by the user. Attribute pasted evidence to the user and distinguish when a change was observed from when it took effect. Report an individual cause only when a source establishes it.
+description: Use when the user asks what changed among associations in a state or county (board turnover, president changes, management-company moves, self-managed transitions, registration changes), wants to follow an association, or pastes a change record to summarize. Separates when a change was observed from when it took effect, attributes pasted excerpts to the user, and names a cause only when a source states it.
 ---
 
 # Track association changes with Common Elements

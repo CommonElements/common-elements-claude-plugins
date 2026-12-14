@@ -1,6 +1,6 @@
 ---
 name: find-vendors
-description: Find contractors, association vendors, licensing records and verified vendor reviews. If the connector is unavailable, say the directory search did not run, ask the user to reconnect and request the search location. Never offer a guessed shortlist for a verification request.
+description: Use when the user needs a contractor or service vendor for an association project (roofing, painting, landscaping, pool, engineering), wants to check a contractor's or manager's license, or asks for vendor reviews or the vendors an association works with. Searches state licensing records and Common Elements vendor profiles and reviews, reports only returned records, and says plainly when nothing is on file or the lookup did not run.
 ---
 
 # Find and vet vendors with Common Elements

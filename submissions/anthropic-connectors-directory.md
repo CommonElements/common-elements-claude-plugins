@@ -8,7 +8,7 @@ Updated 2026-12-14 against the live code (server 1.2.0, pending release) and the
 
 | # | Gate | State on 2026-12-14 |
 |---|---|---|
-| 1 | CE release carrying server 1.2.0 (CE PRs: guidance and citations, lazy auth, prompts and analytics) | Open PRs, not released |
+| 1 | CE release carrying server 1.2.0 (CE PRs #1566 guidance and citations, #1567 lazy auth, #1568 prompts and analytics) | Open PRs, not released |
 | 2 | Every tool has `title`, `annotations.title`, `readOnlyHint`/`destructiveHint` set correctly; names 64 characters or fewer; no description tells Claude to call other tools | Done in 1.2.0, pinned by `register-tools.test.ts` |
 | 3 | Statute and compliance results carry "reference text, not legal advice" (Policy 1A/1B) | Done in 1.2.0, in content and structuredContent |
 | 4 | Seeded reviewer account (Policy 3D), see "Reviewer account plan" | Not created |

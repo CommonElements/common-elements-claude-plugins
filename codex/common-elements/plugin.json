@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "common-elements",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "The information network for community associations: association records, statutes, vendors, RFPs and the change feed, through the hosted Common Elements MCP server.",
   "author": {
     "name": "Common Elements Inc.",
@@ -37,6 +37,7 @@
         "termsOfServiceURL": "https://commonelements.com/terms",
         "defaultPrompt": [
           "Use Common Elements to summarize SUNSET CHATEAU CONDO ASSN in Pinellas County, Florida.",
+          "Use Common Elements to check which filings are linked to SUNSET CHATEAU CONDO ASSN in Pinellas County, FL.",
           "Use Common Elements to draft an RFP for our roof replacement, without publishing it."
         ],
         "brandColor": "#0A2240",

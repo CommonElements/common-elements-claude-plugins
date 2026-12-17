@@ -4,7 +4,7 @@ A plugin marketplace for Claude chat, Cowork and Claude Code from [Common Elemen
 
 | Plugin | What it adds |
 |---|---|
-| [`common-elements`](plugins/common-elements) | The hosted Common Elements MCP server plus skills to research an association, find vendors, run an RFP, check a statute and track board and management changes |
+| [`common-elements`](plugins/common-elements) | The hosted Common Elements MCP server plus skills to research an association, compare linked records, find vendors, run an RFP, check a statute and track board and management changes |
 
 ## Install
 
@@ -32,7 +32,7 @@ Codex reads the same repository: `codex plugin marketplace add CommonElements/co
 
 ## What it does, honestly
 
-- **Association records**: HOA, condo and co-op associations from state registries and other public records. Free access returns public-record basics; deeper sections (management, officers, change feed, building safety, hazard risk) need a paid Data plan. Coverage varies by state and county, and every response says where its data came from.
+- **Association records**: HOA, condo and co-op associations from state registries and other public records. Free access includes public-record basics, nearby searches and a limited change feed. Deeper sections such as management, officers, source inventories, building safety and hazard risk need a paid Data plan. Coverage varies by state and county, and every response says where its data came from.
 - **Statutes**: full-text search and section text for US community association statutes, plus a read-only compliance scan of text explicitly supplied for that purpose. Reference information, not legal advice.
 - **Vendors and RFPs**: contractors and other licensed firms from state licensing-board records, license checks, and the RFP Hub for posting work and reviewing proposals (drafts are private; publishing needs your confirmation). The searchable list of verified Common Elements vendor profiles is small and growing; it only includes vendors that have completed verification.
 - Common Elements complements the management and accounting software associations already use. It is not management or accounting software.

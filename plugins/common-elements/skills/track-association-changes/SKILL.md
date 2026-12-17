@@ -7,15 +7,15 @@ description: Use when the user asks what changed among associations in a state o
 
 If the user supplies an excerpt, introduce the summary with “According to the excerpt you supplied.” Name a source listed in the excerpt as its attribution. Claim independent verification only after retrieving the record. An observation date establishes when the change was recorded. An effective date or the person responsible needs separate evidence.
 
-The change feed records observed changes in public records. It needs a Builder Data plan or higher; the lookback window and row cap grow with the plan.
+The change feed records observed changes in public records. Every plan includes the feed. Free access has a shorter lookback and fewer rows.
 
-1. **Size it first.** Call `get_changes_summary` with `state` (an array of two-letter codes, for example `["FL"]`) and optionally `since` (`YYYY-MM-DD`). It returns event and association counts by change kind. Tell the user the counts before pulling rows.
+1. **Size it first.** Call `get_changes_summary` with `state` (an array of two-letter codes, for example `["FL"]`) and optionally `since` (`YYYY-MM-DD`). It returns event and association counts by change kind. Label these as state totals over the returned window. The summary cannot apply a county, end date or unit filter. For a narrower question, use the filtered event results for any matching total.
 2. **Pull the events.** Call `search_changes` with the filters the user wants:
-   - `kind`: any of `board_turnover`, `board_president_changed`, `officer_added`, `officer_removed`, `officer_title_changed`, `management_company_changed`, `management_company_added`, `management_company_removed`, `self_managed_transition`, `entity_status_changed`, `entity_name_changed`, `license_added`, `license_lapsed`
+   - Pass `kind` as an array, for example `["management_company_changed"]`. Supported values include `board_turnover`, `board_president_changed`, `officer_added`, `officer_removed`, `officer_title_changed`, `management_company_changed`, `management_company_added`, `management_company_removed`, `self_managed_transition`, `entity_status_changed`, `entity_name_changed`, `license_added`, `license_lapsed`
    - `state` (array), `county`, `subtype` (`hoa`, `condo`, `coop`), `since` and `until` (`YYYY-MM-DD`), `min_units` and `max_units`, and `min_magnitude` (0 to 1) to keep only material changes
    - Page with `limit` and `offset`; `since` is clamped to the plan's lookback.
 3. **Open the associations that matter**: `get_association` with the association `id`, and `get_association_management` for the current manager after a management change.
-4. **Report** grouped by change kind, then by county: association, change, observed date, and source. Say how many rows were returned out of the total, and which filters were applied.
+4. **Report** grouped by change kind, then by county: association, change, observed date, and source. Report the applied filters, effective window and rows returned. Only state a filtered total if the response provides it. No observed changes on file cannot rule out a real change.
 5. **Keep watching.** For associations the user wants to keep an eye on, offer `follow_association` (account write access) so updates reach their Common Elements feed.
 
 ## Notes

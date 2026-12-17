@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 (2026-12-17)
+
+- Compare linked records, regional context, source dates and access across associations using the hosted server’s new source inventory. Older connections can still show the public record.
+- Search by filed city, ZIP, registration number or property address. Flag ambiguous matches and distinguish inferred managers from confirmed relationships.
+- Correct free nearby and change-feed availability. Distinguish filtered events from statewide totals. No changes to the connector URL or permissions.
+
 ## 1.2.0 (2026-12-14)
 
 Pairs with Common Elements MCP server 1.2.0. No change to the server URL or consent scopes.

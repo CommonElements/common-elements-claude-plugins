@@ -1,6 +1,6 @@
 # Official MCP Registry packet
 
-Updated 2026-12-14: `server.json` is bumped to **1.2.0** to match the hosted server after the CE release that carries it. Prepared, not published; publishing is outbound and Harry approves it.
+Updated 2026-12-27: `server.json` is **1.4.0**, matching the hosted server, and was published that day with Harry's approval. Check the live entry with the command below. The status list that follows records the earlier 1.1.0 publish.
 
 Status re-checked 2026-10-04 (UTC), after the 1.1.0 publish:
 
@@ -9,7 +9,7 @@ Status re-checked 2026-10-04 (UTC), after the 1.1.0 publish:
 - **The MCP TXT record exists** on commonelements.com: `dig +short TXT commonelements.com` shows `v=MCPv1; k=ed25519; p=VZW3ZX9lO06C+Sq0QC1j8sKPkK0q8QyLF/2aHBRvsHU=` alongside the Google site-verification and SPF records. The key behind it is the one `setup-namespace-key.sh` generates at `~/.config/common-elements/mcp-registry-ed25519.pem`.
 - The private key behind the old HTTP proof (`p=J8IcjK1xvG+bilJFZxYKPdW2AW0A93dZohjlJwpdNo0=`) is still not on this Mac; DNS authentication replaces it for future publishes.
 
-`server.json` here is **version 1.1.0 under the same name**, `com.commonelements/data`, rather than a second entry. Registry names are permanent, and directories that ingest the registry (PulseMCP, Glama) already key on this one. It validates against the 2025-12-11 schema (checked with ajv). The description is 94 characters; the limit is 100.
+`server.json` here keeps the same name, `com.commonelements/data`, rather than a second entry. Registry names are permanent, and directories that ingest the registry (PulseMCP, Glama) already key on this one. It validates against the 2025-12-11 schema (checked with ajv). The description is 94 characters; the limit is 100.
 
 > The Common Elements app repo now uses `com.commonelements/data` in both `packages/mcp-server/server.json` and `mcpName` in `packages/mcp-server/package.json` (CE PR #880, merged), with a test pinning both. `com.commonelements/mcp` was never published. Publish the npm package only with that `mcpName`.
 

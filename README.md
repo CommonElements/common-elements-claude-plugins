@@ -4,7 +4,7 @@ A plugin marketplace for Claude chat, Cowork and Claude Code from [Common Elemen
 
 | Plugin | What it adds |
 |---|---|
-| [`common-elements`](plugins/common-elements) | The hosted Common Elements MCP server plus skills to research an association, compare linked records, find vendors, run an RFP, check a statute and track board and management changes |
+| [`common-elements`](plugins/common-elements) | The hosted Common Elements MCP server plus skills to research an association, compare linked records, find vendors, run an RFP, check a statute and track board and registration changes |
 
 ## Install
 

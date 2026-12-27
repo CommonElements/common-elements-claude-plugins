@@ -21,7 +21,7 @@ Each was checked on 2026-10-04 against the live site or the code (`apps/web` in 
 1. **`/.well-known/security.txt`** with a security contact. Live check: **404**. Required by the portfolio playbook before the Anthropic directories.
 2. **An MCP and connected-apps section in the privacy policy.** https://commonelements.com/privacy (updated October 2026, no draft banner) does not mention the MCP server, AI assistants or connected apps except in the footer link. Add a section covering: what the server returns, that OAuth issues an API key bound to the user, what is logged per tool call (the `mcp_tool_called` event), that compliance-scan text is not stored, retention, and revocation under Settings, Connected apps. Terms (updated August 2026) have no draft banner either.
 3. **Account tools on for every user.** Account tools (RFPs, forum, messages, profile) are gated by the PostHog flag `mcp_account_access_enabled`, which fails closed (`apps/web/app/api/[transport]/_lib/account-auth.ts:155`). On 2026-10-04 `list_rfp_categories` answered for Harry's own connection, which proves the flag is on for him, not for everyone. Confirm the flag's release condition is everyone before any listing that mentions RFPs.
-4. **A reviewer account**, no MFA, email codes or magic links, password sign-in. Give it an active association organization with a draft RFP, a forum thread, and a Data plan of **Growth** (so building safety and hazard risk work; Builder covers the rest). Store the credentials in a password manager, never in this repo.
+4. **A reviewer account**, no MFA, email codes or magic links, password sign-in. Give it an active association organization with a draft RFP, a forum thread, and a **Business Plus** Data plan (so building safety and hazard risk work; Business covers the rest). Store the credentials in a password manager, never in this repo.
 5. **Public documentation** of the connector. https://commonelements.com/developers/mcp exists (200). Before Anthropic review, add the plugin install commands by setting `AI_PLUGINS_REPO` in `apps/web/lib/mcp/install-links.ts` to `"CommonElements/common-elements-claude-plugins"` once the repo is public.
 6. **OpenAI domain verification route** at `/.well-known/openai-apps-challenge` that returns the dashboard's token as plain text. It does not exist in the code (`apps/web/app/.well-known/` holds only `mcp-registry-auth`). The token comes from the OpenAI dashboard, so this is a small CE PR made during submission.
 7. **OpenAI identity verification** (individual or business) for the OpenAI organization that submits.
@@ -53,11 +53,11 @@ Use these exactly. No claims beyond what the server does today. Never describe C
 | Registry id | `com.commonelements/data` |
 | Auth | OAuth 2.1: authorization code with PKCE S256, dynamic client registration and client ID metadata documents, public clients, refresh tokens, RFC 9728 metadata at https://commonelements.com/.well-known/oauth-protected-resource. A Common Elements API key also works as a Bearer token. Unauthenticated calls get 401 with `WWW-Authenticate: Bearer ... resource_metadata=...` (verified 2026-10-04). |
 | Scopes | Data: `associations`, `risk`, `compliance`, `statutes`, `licenses`, `vendors.read`, `vendors`, `professionals`. Account (chosen as none, read or write per area on the consent screen): `account:read/write`, `forum:read/write`, `rfp:read/write`, `messages:read/write`, `connections:write`. Plus `offline_access`. |
-| Price | Free account works. Paid Data plans (Builder, Growth, Scale, Enterprise) unlock management, officers, change feed, building safety and hazard risk. |
+| Price | Free account works. Business, Business Plus and Enterprise Data plans unlock management and officers, and lengthen the change feed; building safety and hazard risk start at Business Plus. |
 
 **Tagline (up to 55 characters, 53):** Community association records, statutes and RFP tools
 
-**Short description (up to 200 characters, 162):** Look up HOA, condo and co-op association records, read state statutes with citations, check contractor licenses, run RFPs and follow board and management changes.
+**Short description (up to 200 characters, 162):** Look up HOA, condo and co-op association records, read state statutes with citations, check contractor licenses, run RFPs and follow board and officer changes.
 
 **Subtitle (up to 30 characters, 28):** Association records and RFPs
 
@@ -73,7 +73,7 @@ Use these exactly. No claims beyond what the server does today. Never describe C
 >
 > RFPs: draft a request for proposals for your association, publish it after you approve a preview, and review the proposals that come in.
 >
-> Change feed (paid): associations whose board, president or management company changed, by state, county, type and date.
+> Change feed: associations whose board, president, officers or registration status changed, by state, county, type and date. Free access has a shorter window; management changes are not recorded.
 >
 > Your account: forum threads, messages and notifications, limited to the read or write access you grant at sign-in.
 >

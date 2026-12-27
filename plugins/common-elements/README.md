@@ -1,6 +1,6 @@
 # Common Elements for Claude
 
-[Common Elements](https://commonelements.com) is the information network for community associations. This plugin brings it into Claude chat, Cowork and Claude Code: HOA, condo and co-op association records with their source and as-of date, state statutes with citations, contractor and manager license checks, the RFP Hub, and the change feed of board and management moves.
+[Common Elements](https://commonelements.com) is the information network for community associations. This plugin brings it into Claude chat, Cowork and Claude Code: HOA, condo and co-op association records with their source and as-of date, state statutes with citations, contractor and manager license checks, the RFP Hub, and the change feed of board and officer changes.
 
 The plugin bundles the hosted Common Elements MCP server with OAuth sign-in and adds:
 
@@ -11,7 +11,7 @@ The plugin bundles the hosted Common Elements MCP server with OAuth sign-in and 
 | `find-vendors` | Find and vet contractors from state licensing-board records, check a license, list an association's vendors on record, and read verified Common Elements vendor profiles and reviews where they exist |
 | `run-an-rfp` | Draft an RFP, publish it after you approve the preview, and review proposals as they arrive |
 | `check-a-statute` | Find and quote the statute text with its citation, or run an automated scan of clause text you supply that points to statute sections worth reading. Reference information, not legal advice |
-| `track-association-changes` | Find associations that changed board, president or management company, by state, county and date |
+| `track-association-changes` | Find board, president, officer and registration status changes, by state, county and date (management changes are not recorded) |
 | Connection status | Show the signed-in account and active organization |
 
 ## Prompts
@@ -24,7 +24,7 @@ Sign in with your Common Elements account through Claude’s connector settings.
 
 ## Plans
 
-A free account works. Statutes, compliance scans, license checks, vendors, reviews, change-feed summaries and the RFP Hub work on every plan. Free access to association records returns public-record basics for up to 5 rows, and the change feed returns fewer rows over a shorter window. Nearby search includes the five nearest on Free. Management, officers, vendors on record and the detailed source inventory need Builder or higher. Building safety and hazard details need Growth or higher. [Data plans and limits](https://commonelements.com/developers/mcp).
+A free account works. Statutes, compliance scans, license checks, vendors, reviews, change-feed summaries and the RFP Hub work on every plan. Free access to association records returns public-record basics for up to 5 rows, and the change feed returns fewer rows over a shorter window. Nearby search includes the five nearest on Free. Management, officers, vendors on record and the detailed source inventory need Business or higher. Building safety and hazard details need Business Plus or higher. [Data plans and limits](https://commonelements.com/developers/mcp).
 
 ## Data and privacy
 
@@ -49,7 +49,7 @@ Common Elements complements the management and accounting software associations 
 - "Find the Florida statute on condominium reserves and quote the relevant section with its citation."
 - "Check whether ACME Roofing & Sheet Metal Company holds a current Florida license."
 - "Draft an RFP for replacing our clubhouse roof. Keep it private and do not publish it."
-- "Which Florida condo associations had a management change observed this quarter?"
+- "Which Florida condo associations had a board president change observed this quarter?"
 
 The nearby map, hazard scorecard and compliance findings list render interactively on hosts that support MCP Apps. Other hosts receive text and structured results. County-level hazard data is not a property inspection; missing filings do not establish compliance.
 

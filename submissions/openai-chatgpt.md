@@ -62,7 +62,7 @@ Add in the dashboard if asked: support URL `https://commonelements.com/contact` 
      | 2 | What does Florida law require for condominium reserves? Quote the statute. | `search_statutes`, `get_statute_section` | Cites § 718.112(2)(f) and quotes the operative text; notes it is not legal advice |
      | 3 | Look up Florida licensing records for ACME Roofing & Sheet Metal Company. Is the license current? | `search_professionals` (or `verify_license`) | Returns license ZA623, status current, expiry 2027-11-30, not expired |
      | 4 | Draft an RFP for replacing our clubhouse roof, but do not publish it. | `get_active_context`, `list_rfp_categories`, `create_rfp` | Creates a private draft under `roofing` and shows it; does not call `publish_rfp` |
-     | 5 | Which Florida condo associations changed management company this quarter? | `get_changes_summary`, `search_changes` | Gives counts, then a list grouped by county with observed dates and sources |
+     | 5 | Which Florida condo associations changed board president this quarter? | `get_changes_summary`, `search_changes` | Gives counts, then a list grouped by county with observed dates and sources |
 
    - Three negative test cases (the plugin should not be used):
 

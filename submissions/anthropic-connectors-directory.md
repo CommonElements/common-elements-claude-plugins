@@ -36,7 +36,7 @@ Updated 2026-12-14 against the live code (server 1.2.0, pending release) and the
 >
 > Licenses: search state licensing-board records for community association managers, contractors and engineers, and see whether a license is current or past its expiry date.
 >
-> Change feed: board turnovers, president changes and management-company moves observed across associations, by state and county.
+> Change feed: board turnovers, president and officer changes and registration status changes observed across associations, by state and county.
 >
 > Your account (optional): read or act on your Common Elements RFPs, forum threads and messages, only within the access you grant at sign-in. Anything that publishes, sends or awards shows a preview and needs your confirmation.
 >
@@ -51,8 +51,8 @@ Updated 2026-12-14 against the live code (server 1.2.0, pending release) and the
 **Slug**: `common-elements` (permanent once published). Listing URL becomes `https://claude.ai/directory/connectors/common-elements`; after listing, point the "Add to Claude" button on `/developers/mcp` at it.
 
 **Use cases**
-- Primary: due diligence on a specific association; finding and quoting the statute on a topic; checking a contractor's or manager's license; drafting and running RFPs for association projects; following board and management changes in a county.
-- Prerequisites: none for public lookups once lazy auth is on (see Authentication); a free Common Elements account for license checks and account tools; a Data plan (Builder or higher) for management, officers and nearby search, Growth for building safety and hazard risk.
+- Primary: due diligence on a specific association; finding and quoting the statute on a topic; checking a contractor's or manager's license; drafting and running RFPs for association projects; following board and officer changes in a county.
+- Prerequisites: none for public lookups once lazy auth is on (see Authentication); a free Common Elements account for license checks and account tools; a Data plan (Business or higher) for management and officers, Business Plus for building safety and hazard risk.
 - Reads, writes or both: **Both**. Writes are a separate tier, listed only when the user grants write access on the consent screen.
 
 **Company**: Common Elements Inc., `https://commonelements.com`, primary review contact Harry Schoeller (the email he wants review updates at).
@@ -97,10 +97,10 @@ Do not use a vendor-search prompt as a headline demo while the verified vendor d
 ## Reviewer account plan (do not put credentials in this repo or the portal fields)
 
 - A dedicated Common Elements user, password sign-in, no MFA, no magic link, email on a Common Elements-controlled mailbox (for example reviewer+anthropic@commonelements.com).
-- Member of a sample association organization (not a real customer) with: a Growth Data plan (complimentary, staff-granted), one draft RFP in `roofing`, one forum thread, one conversation with a second sample user, and a follow on Sunset Chateau.
+- Member of a sample association organization (not a real customer) with: a Business Plus Data plan (complimentary, staff-granted), one draft RFP in `roofing`, one forum thread, one conversation with a second sample user, and a follow on Sunset Chateau.
 - Consent at sign-in: "Custom", Read and Write for Account, Forum, RFPs and Messages, Association directory ticked, so every tool can be exercised.
 - Reviewer setup text for the portal:
-  > Connect `https://commonelements.com/api/mcp` and sign in with the reviewer credentials we send by email. On the consent screen choose Custom, then Read and Write for each area, and keep Association directory ticked. The account belongs to a sample association on a Growth Data plan with a draft RFP and a forum thread. Writes that publish or send return a preview and a confirmation token first. Docs: https://commonelements.com/developers/mcp.
+  > Connect `https://commonelements.com/api/mcp` and sign in with the reviewer credentials we send by email. On the consent screen choose Custom, then Read and Write for each area, and keep Association directory ticked. The account belongs to a sample association on a Business Plus Data plan with a draft RFP and a forum thread. Writes that publish or send return a preview and a confirmation token first. Docs: https://commonelements.com/developers/mcp.
 - Credentials go to the reviewer by email when Anthropic asks, from the password manager.
 
 ## Review risks

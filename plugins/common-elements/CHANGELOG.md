@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 (2026-12-27)
+
+- The change feed does not record management changes. Removed the claims that it does, and the change kinds the server does not have.
+- Plan names are now Business and Business Plus. No changes to the connector URL or permissions.
+
 ## 1.3.0 (2026-12-17)
 
 - Compare linked records, regional context, source dates and access across associations using the hosted server’s new source inventory. Older connections can still show the public record.
